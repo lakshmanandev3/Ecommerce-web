@@ -1,0 +1,42 @@
+.newsletter{
+    width: 65%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    background: linear-gradient(180deg,pink,white 60%);
+    margin-bottom: 150px;
+    margin-top: 50px;
+    gap: 30px;
+}
+.newsletter div{
+    display: flex;
+    width: 500px;
+    height: 37px;
+    /* flex-direction: ; */
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border: 1px solid grey;
+    border-radius: 30px;
+}
+
+.newsletter input{
+    width: 500px;
+    border: none;
+    outline: none;
+    padding: 0px;
+    margin-left: 10px;
+}
+
+.newsletter div button{
+    cursor: pointer;
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+}

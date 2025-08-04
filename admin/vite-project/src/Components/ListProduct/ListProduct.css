@@ -1,0 +1,7 @@
+.listproduct-format-main{
+    display: grid;
+    grid-template-columns: .5fr 1fr .5fr .5fr .5fr .5fr;
+}
+.listproduct-allproduct{
+    overflow-y: auto;
+}

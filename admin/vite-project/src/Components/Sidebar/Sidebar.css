@@ -1,0 +1,18 @@
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 60px;
+    width: 240px;
+    gap: 20px;
+    text-decoration: none;
+    
+}
+.sidebar-item{
+    display: flex;
+    background-color: lightgray;
+    
+}
+Link{
+    text-decoration: none;
+    
+}

@@ -1,0 +1,26 @@
+// import mongoose from "mongoose";
+const mongoose=require("mongoose")
+
+const UserSchema=mongoose.Schema({
+         name:{
+            type:String
+         },
+         email:{
+            type:String,
+            unique:true
+         },
+         password:{
+            type:String
+         },
+         cartData:{
+            type:Object
+         },
+         date:{
+            type:Date,
+            default:Date.now()
+         }
+})
+
+const usermodel=mongoose.model("User",UserSchema)
+
+module.exports=usermodel

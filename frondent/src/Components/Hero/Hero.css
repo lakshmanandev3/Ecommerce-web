@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+.hero{
+    height: 100vh;
+    background: linear-gradient(180deg, pink,white 60%);
+    display: flex;
+}
+.hero-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 180px;
+}
+.hero-hand-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.hero-hand-icon img{
+  width: 105px;
+}
+.hero-latest-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 310px;
+    border-radius: 75px;
+    background: orangered;
+    color: white;
+}
+.hero-right{
+    flex: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hero-right img{
+    width: 500px;
+    height: 500px;
+}
